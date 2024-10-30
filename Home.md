@@ -30,11 +30,11 @@ To install this project, follow these steps:
 
 # Usage
 This section provides examples of how to use this project:
+
 1. Basic Usage: bash command for basic usage 
-2. Advanced Features: Typo correction, Search box, and link directories.
-3. The typo correction works the same as any site, you miss-spell a word and a red underline apears you click the word and the correct way to spell the word will show up.
-4. The search box on our site will help you find certain parts of our site. All you have to do is type in a specific word and it will bring you to where you want to be on the page.
-5. The link directories will bring you to certain parts of the web or git accounts and repos.  
+2. Advanced Features: Search box, and link directories.
+3. The search box on our site will help you find certain parts of our site. All you have to do is type in a specific word and it will bring you to where you want to be on the page.
+4. The link directories will bring you to certain parts of the web or git accounts and repos.  
 
 
 # Contributing 
