@@ -4,12 +4,12 @@
 
 Hello my name is James Roberts, I am learning to become a web developer through trios college. 
 The web development field will help me build my future family with ease. My goal is to get a 
-position as a mobile web developer so I can move overseas so I can provide for my girlfriend 
-there and and our future kids. I am very intrigued with this career path and I am driven to 
-improve every day. I am very lucky be learning this career with trios college because they 
+position as a mobile web developer so I can move overseas to provide for my girlfriend 
+there and our future kids. I am very intrigued with this career path and I am driven to 
+improve every day. I am very lucky to be learning this career with trios college because they 
 are extremely good at teaching courses and are very thurough with the examples and samples 
 they give you to learn off of. I am a hard working young man who is excited to hopefuly become
-a mobile web developer and to reach my goals for the future. 
+a mobile web developer and reach my goals for the future. 
 
 
 [Table of Contents]
